@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Priya Sharma",
+    "specialization": "Cardiologist",
+    "image": "/doctor1.jpg",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Dr. Rahul Verma",
+    "specialization": "Dermatologist",
+    "image": "/doctor2.jpg",
+    "available": false
+  }
+]
